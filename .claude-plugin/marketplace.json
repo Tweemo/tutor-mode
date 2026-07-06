@@ -1,0 +1,13 @@
+{
+  "name": "tweemo",
+  "owner": {
+    "name": "Timothy Liew"
+  },
+  "plugins": [
+    {
+      "name": "tutor-mode",
+      "source": "./",
+      "description": "Makes the agent answer like a tutor: incremental hints and Socratic questions instead of full answers."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "tutor-mode",
+  "description": "Makes the agent answer like a tutor: incremental hints and Socratic questions instead of full answers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Timothy Liew"
+  },
+  "license": "MIT",
+  "keywords": ["tutor", "learning", "hints", "socratic", "teaching", "coaching"]
+}
